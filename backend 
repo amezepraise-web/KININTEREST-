@@ -1,0 +1,44 @@
+
+
+material_cost_calculator_py
+
+
+
+
+
+# COLLECT MATERIAL INFORMATION
+
+material_name = input("What is the name of your material? ")
+
+quantity = float(input("How much " + material_name + " do you have? "))
+
+use = input("What do you intend to use " + material_name + " for? ")
+
+unit = input("What unit is " + material_name + " measured in? ")
+
+price_per_unit = float(input("What is the price per unit? "))
+
+currency = input("Which currency are you using? ")
+
+
+# CALCULATE TOTAL COST
+
+total_cost = quantity * price_per_unit
+
+
+# DISPLAY MATERIAL COST SUMMARY
+
+print("==============================")
+print("         KININTEREST")
+print("      MATERIAL COST SUMMARY")
+print("==============================")
+
+print("Material:", material_name)
+print("Quantity:", quantity, unit)
+print("Intended use:", use)
+print("Price per unit:", currency, format(price_per_unit, ",.2f"))
+
+print("------------------------------")
+print("TOTAL COST:", currency, format(total_cost, ",.2f"))
+print("==============================")
+print("Thank you for using Kininterest!")
